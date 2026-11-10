@@ -35,6 +35,9 @@ MANIFEST
 # Installer logs
 pip-log.txt
 pip-delete-this-directory.txt
+# Large training datasets
+Add-Content .gitignore "scripts/ch03-build-tokenizer/output/tokenizer_corpus.parquet"
+scripts/ch03-build-tokenizer/output/tokenizer_corpus.parquet
 
 # Unit test / coverage reports
 htmlcov/
@@ -218,3 +221,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+scripts/ch03-build-tokenizer/output/tokenizer_corpus.parquet
