@@ -19,6 +19,7 @@ dependencies = [
     "trackio>=0.34.0",
     "pytest>=7.0",
     "fastparquet>=2026.5.0",
+    
 ]
 
 [tool.setuptools.packages.find]
